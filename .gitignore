@@ -1,0 +1,8 @@
+venv/
+av_sync_env/
+syncnet_python/data/*.model
+syncnet_python/data/*.avi
+syncnet_python/detectors/s3fd/weights/
+__pycache__/
+*.pyc
+.DS_Store
